@@ -1,0 +1,23 @@
+{
+    "configurations": [
+        {
+            "name": "AVR GCC",
+            "includePath": [
+                "${workspaceFolder}",
+                "${workspaceFolder}/HAL_driver_inc"
+            ],
+            "defines": [
+                "F_CPU=16000000UL",
+                "__AVR_ATmega328P__"
+            ],
+            "compilerPath": "avr-gcc",  // или полный путь, например: "C:/avr-gcc/bin/avr-gcc.exe"
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-gcc-x64",
+            "compilerArgs": [
+                "-mmcu=atmega328p"
+            ]
+        }
+    ],
+    "version": 4
+}

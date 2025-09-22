@@ -1,0 +1,30 @@
+make.exe --dry-run --always-make --keep-going --print-directory
+make.exe: Entering directory 'c:/temlate_avr'
+echo "[SETUP] Creating directories..."
+if not exist "build" mkdir "build"
+if not exist "build\HAL_driver_src" mkdir "build\HAL_driver_src"
+echo "[SETUP] Directories ready."
+echo "[CC] Compiling main.c"
+avr-gcc -I. -IHAL_driver_inc -Wall -Wextra -O2 -fdata-sections -ffunction-sections -mmcu=atmega328p -DF_CPU=16000000UL -c main.c -o build\main.o
+echo "[CC] Compiling Systick.c"
+avr-gcc -I. -IHAL_driver_inc -Wall -Wextra -O2 -fdata-sections -ffunction-sections -mmcu=atmega328p -DF_CPU=16000000UL -c Systick.c -o build\Systick.o
+echo "[CC] Compiling HAL_driver_src\ADC.c"
+avr-gcc -I. -IHAL_driver_inc -Wall -Wextra -O2 -fdata-sections -ffunction-sections -mmcu=atmega328p -DF_CPU=16000000UL -c HAL_driver_src\ADC.c -o build\HAL_driver_src\ADC.o
+echo "[CC] Compiling HAL_driver_src\GPIO.c"
+avr-gcc -I. -IHAL_driver_inc -Wall -Wextra -O2 -fdata-sections -ffunction-sections -mmcu=atmega328p -DF_CPU=16000000UL -c HAL_driver_src\GPIO.c -o build\HAL_driver_src\GPIO.o
+echo "[CC] Compiling HAL_driver_src\I2c.c"
+avr-gcc -I. -IHAL_driver_inc -Wall -Wextra -O2 -fdata-sections -ffunction-sections -mmcu=atmega328p -DF_CPU=16000000UL -c HAL_driver_src\I2c.c -o build\HAL_driver_src\I2c.o
+echo "[CC] Compiling HAL_driver_src\MP3_TF16P.c"
+avr-gcc -I. -IHAL_driver_inc -Wall -Wextra -O2 -fdata-sections -ffunction-sections -mmcu=atmega328p -DF_CPU=16000000UL -c HAL_driver_src\MP3_TF16P.c -o build\HAL_driver_src\MP3_TF16P.o
+echo "[CC] Compiling HAL_driver_src\UART.c"
+avr-gcc -I. -IHAL_driver_inc -Wall -Wextra -O2 -fdata-sections -ffunction-sections -mmcu=atmega328p -DF_CPU=16000000UL -c HAL_driver_src\UART.c -o build\HAL_driver_src\UART.o
+echo "[LD] Linking build\TEMPLATE_AVR.elf"
+avr-gcc -Wl,--gc-sections -mmcu=atmega328p -o build\TEMPLATE_AVR.elf build\main.o build\Systick.o build\HAL_driver_src\ADC.o build\HAL_driver_src\GPIO.o build\HAL_driver_src\I2c.o build\HAL_driver_src\MP3_TF16P.o build\HAL_driver_src\UART.o
+echo "[LD] ELF build complete: build\TEMPLATE_AVR.elf"
+echo "[OBJCOPY] Generating HEX: build\TEMPLATE_AVR.hex"
+avr-objcopy -O ihex build\TEMPLATE_AVR.elf build\TEMPLATE_AVR.hex
+echo "[OBJCOPY] HEX file ready: build\TEMPLATE_AVR.hex"
+echo "[SIZE] Firmware size:"
+avr-size build\TEMPLATE_AVR.hex
+make.exe: Leaving directory 'c:/temlate_avr'
+ 

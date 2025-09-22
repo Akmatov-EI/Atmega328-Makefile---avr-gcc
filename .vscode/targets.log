@@ -1,0 +1,546 @@
+make.exe all --print-data-base --no-builtin-variables --no-builtin-rules --question
+# GNU Make 4.2.1
+# Built for Windows32
+# Copyright (C) 1988-2016 Free Software Foundation, Inc.
+# License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+# This is free software: you are free to change and redistribute it.
+# There is NO WARRANTY, to the extent permitted by law.
+
+# Make data base, printed on Mon Sep 22 21:26:58 2025
+
+# Variables
+
+# 'override' directive
+GNUMAKEFLAGS := 
+# automatic
+<D = $(patsubst %/,%,$(patsubst %\,%,$(dir $<)))
+# automatic
+?F = $(notdir $?)
+# environment
+QTMSBUILD = C:\Users\ahmat\AppData\Local\QtMsBuild
+# environment
+STM32CLT_PATH = C:\ST\STM32CubeCLT_1.16.0
+# default
+.SHELLFLAGS := -c
+# environment
+CARBON_MEM_DISABLE = 1
+# environment
+GATEWAY_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\gateway.vmoptions
+# makefile
+MAKEFLAGS = pqrR
+# makefile (from 'Makefile', line 27)
+TARGET = $(OBJ_DIR)\$(PROJECT).hex
+# automatic
+?D = $(patsubst %/,%,$(patsubst %\,%,$(dir $?)))
+# environment
+VISUALGDB_DIR = C:\Program Files (x86)\Sysprogs\VisualGDB\
+# environment
+WEBSTORM_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\webstorm.vmoptions
+# automatic
+@D = $(patsubst %/,%,$(patsubst %\,%,$(dir $@)))
+# environment
+HOMEDRIVE = C:
+# automatic
+@F = $(notdir $@)
+# automatic
+^D = $(patsubst %/,%,$(patsubst %\,%,$(dir $^)))
+# makefile
+CURDIR := c:/temlate_avr
+# default
+SHELL := sh.exe
+# environment
+WINDIR = C:\Windows
+# environment
+VSCODE_NLS_CONFIG = {"userLocale":"ru","osLocale":"ru","resolvedLanguage":"ru","defaultMessagesFile":"C:\\Users\\ahmat\\AppData\\Local\\Programs\\Microsoft VS Code\\resources\\app\\out\\nls.messages.json","languagePack":{"translationsConfigFile":"C:\\Users\\ahmat\\AppData\\Roaming\\Code\\clp\\62cde6e335bed366b3823b9467f1f67b.ru\\tcf.json","messagesFile":"C:\\Users\\ahmat\\AppData\\Roaming\\Code\\clp\\62cde6e335bed366b3823b9467f1f67b.ru\\c306e94f98122556ca081f527b466015e1bc37b0\\nls.messages.json","corruptMarkerFile":"C:\\Users\\ahmat\\AppData\\Roaming\\Code\\clp\\62cde6e335bed366b3823b9467f1f67b.ru\\corrupted.info"},"locale":"ru","availableLanguages":{"*":"ru"},"_languagePackId":"62cde6e335bed366b3823b9467f1f67b.ru","_languagePackSupport":true,"_translationsConfigFile":"C:\\Users\\ahmat\\AppData\\Roaming\\Code\\clp\\62cde6e335bed366b3823b9467f1f67b.ru\\tcf.json","_cacheRoot":"C:\\Users\\ahmat\\AppData\\Roaming\\Code\\clp\\62cde6e335bed366b3823b9467f1f67b.ru","_resolvedLanguagePackCoreLocation":"C:\\Users\\ahmat\\AppData\\Roaming\\Code\\clp\\62cde6e335bed366b3823b9467f1f67b.ru\\c306e94f98122556ca081f527b466015e1bc37b0","_corruptedFile":"C:\\Users\\ahmat\\AppData\\Roaming\\Code\\clp\\62cde6e335bed366b3823b9467f1f67b.ru\\corrupted.info"}
+# makefile (from 'Makefile', line 7)
+CFLAGS = -Wall -Wextra -O2 -fdata-sections -ffunction-sections -mmcu=$(MCU) -DF_CPU=$(F_CPU)
+# environment
+ONEDRIVE = C:\Users\ahmat\OneDrive
+# makefile (from 'Makefile', line 34)
+AVRDUDE_FLAGS = -p $(MCU) -c $(AVRDUDE_PROGRAMMER)
+# environment
+PUBLIC = C:\Users\Public
+# environment
+PATHEXT = .COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+# makefile (from 'Makefile', line 28)
+ELF_FILE = $(OBJ_DIR)\$(PROJECT).elf
+# makefile (from 'Makefile', line 1)
+MAKEFILE_LIST :=  Makefile
+# makefile (from 'Makefile', line 2)
+PROJECT = TEMPLATE_AVR
+# environment
+TMP = C:\Users\ahmat\AppData\Local\Temp
+# makefile (from 'Makefile', line 14)
+OBJ_DIR = build
+# environment
+PROGRAMW6432 = C:\Program Files
+# environment
+PROGRAMDATA = C:\ProgramData
+# environment
+STUDIO_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\studio.vmoptions
+# environment
+WEBIDE_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\webide.vmoptions
+# environment
+AUTINSTLOG = C:\ProgramData\Siemens\Automation\Logfiles\Setup\
+# environment
+VSCODE_CWD = C:\Users\ahmat\AppData\Local\Programs\Microsoft VS Code
+# default
+MAKE_HOST := Windows32
+# makefile (from 'Makefile', line 17)
+OBJ_FILES = $(OBJ_DIR)\main.o $(OBJ_DIR)\Systick.o $(OBJ_DIR)\HAL_driver_src\ADC.o $(OBJ_DIR)\HAL_driver_src\GPIO.o $(OBJ_DIR)\HAL_driver_src\I2c.o $(OBJ_DIR)\HAL_driver_src\MP3_TF16P.o $(OBJ_DIR)\HAL_driver_src\UART.o
+# environment
+PATH = C:\Program Files\Microsoft\jdk-21.0.8.9-hotspot\bin;C:\Program Files\Common Files\Siemens\Automation\Simatic OAM\bin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\STMicroelectronics\stlink_server;C:\ST\STM32CubeCLT_1.16.0;C:\ST\STM32CubeCLT_1.16.0\CMake\bin;C:\ST\STM32CubeCLT_1.16.0\Ninja\bin;C:\ST\STM32CubeCLT_1.16.0\GNU-tools-for-STM32\bin;C:\ST\STM32CubeCLT_1.16.0\STLink-gdb-server\bin;C:\ST\STM32CubeCLT_1.16.0\STM32CubeProgrammer\bin;C:\ProgramData\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\STMicroelectronics\STM32 ST-LINK Utility\ST-LINK Utility;C:\Program Files\PuTTY\;C:\avr-gcc-14.1.0-x64-windows\bin;C:\Program Files (x86)\arm-gnu-toolchain-13.2.Rel1-mingw-w64-i686-arm-none-eabi\bin;C:\Program Files\Git\cmd;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;D:\wch-riscv-compiler-main\RISC-V_Embedded_GCC12\bin;C:\Users\ahmat\AppData\Local\Microsoft\WindowsApps;C:\Users\ahmat\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files (x86)\gcc-arm-none-eabi-10.3-2021.10\bin;C:\MinGW\bin;C:\Program Files\CMake\bin;C:\xpack-openocd-0.12.0-3\bin;C:\avr-gcc-14.1.0-x64-windows\bin;C:\Program Files (x86)\arm-gnu-toolchain-13.2.Rel1-mingw-w64-i686-arm-none-eabi\arm-none-eabi\bin;C:\Users\ahmat\OneDrive\���������\processing-4.3\processing.exe;C:\Users\ahmat\.lmstudio\bin;C:\Users\ahmat\AppData\Local\Programs\cursor\resources\app\bin;C:\ST\STM32CubeCLT_1.16.0\STLink-gdb-server\bin;D:\xpack-riscv-none-elf-gcc-14.2.0-3\bin;
+# environment
+SIMATIC_OAM_DATA = C:\ProgramData\Siemens\Automation\Simatic OAM
+# environment
+PHPSTORM_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\phpstorm.vmoptions
+# environment
+COMMONPROGRAMW6432 = C:\Program Files\Common Files
+# environment
+VSCODE_DOTNET_INSTALL_TOOL_ORIGINAL_HOME = undefined
+# environment
+PROCESSOR_ARCHITECTURE = AMD64
+# environment
+ASCON_POLYNOM_LIBRARY = 1
+# environment
+USERPROFILE = C:\Users\ahmat
+# environment
+AL 
+LUSERSPROFILE = C:\ProgramData
+# environment
+GOLAND_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\goland.vmoptions
+# makefile (from 'Makefile', line 31)
+AVRDUDE = avrdude
+# environment
+NUMBER_OF_PROCESSORS = 12
+# environment
+ELECTRON_RUN_AS_NODE = 1
+# makefile (from 'Makefile', line 8)
+LDFLAGS = -Wl,--gc-sections -mmcu=$(MCU)
+# environment
+JETBRAINSCLIENT_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\jetbrainsclient.vmoptions
+# default
+.FEATURES := target-specific order-only second-expansion else-if shortest-stem undefine oneshell archives jobserver output-sync load
+# environment
+IDEA_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\idea.vmoptions
+# environment
+DATASPELL_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\dataspell.vmoptions
+# makefile (from 'Makefile', line 39)
+SIZE = avr-size
+# automatic
+%F = $(notdir $%)
+# makefile (from 'Makefile', line 4)
+F_CPU = 16000000UL
+# environment
+CHROME_CRASHPAD_PIPE_NAME = \\.\pipe\crashpad_16416_DQPRQSBVCUIMXXZM
+# environment
+COMPUTERNAME = DESKTOP-HRUEK68
+# environment
+VSCODE_CRASH_REPORTER_PROCESS_TYPE = extensionHost
+# makefile (from 'Makefile', line 11)
+INC_FLAGS = -I. -IHAL_driver_inc
+# environment
+PROGRAMFILES = C:\Program Files
+# default
+.LOADED := 
+# environment
+DRIVERDATA = C:\Windows\System32\Drivers\DriverData
+# environment
+JETBRAINS_CLIENT_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\jetbrains_client.vmoptions
+# environment
+ORIGINAL_XDG_CURRENT_DESKTOP = undefined
+# environment
+USERNAME = ahmat
+# environment
+SIMATIC_OAM = C:\Program Files\Common Files\Siemens\Automation\Simatic OAM
+# environment
+KMP_DUPLICATE_LIB_OK = TRUE
+# environment
+PGDATA = C:\Program Files\ASCON\KOMPAS-3D v22\Libs\PolynomLib\Templates\LocalBase\data
+# environment
+DEVECOSTUDIO_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\devecostudio.vmoptions
+# environment
+RIDER_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\rider.vmoptions
+# environment
+VSCODE_CODE_CACHE_PATH = C:\Users\ahmat\AppData\Roaming\Code\CachedData\c306e94f98122556ca081f527b466015e1bc37b0
+# environment
+APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL = true
+# environment
+COMMONPROGRAMFILES = C:\Program Files\Common Files
+# environment
+LOGONSERVER = \\DESKTOP-HRUEK68
+# environment
+ONEDRIVECONSUMER = C:\Users\ahmat\OneDrive
+# environment
+VSCODE_HANDLES_UNCAUGHT_ERRORS = true
+# environment
+USERDOMAIN = DESKTOP-HRUEK68
+# environment
+MAKELEVEL := 0
+# makefile (from 'Makefile', line 3)
+MCU = atmega328p
+# environment
+STM32CUBEMX_PATH = C:\Users\ahmat\AppData\Local\Programs\STM32CubeMX
+# default
+MAKECMDGOALS := all
+# makefile (from 'Makefile', line 37)
+CC = avr-gcc
+# environment
+VSCODE_ESM_ENTRYPOINT = vs/workbench/api/node/extensionHostProcess
+# default
+MAKE_VERSION := 4.2.1
+# makefile
+.DEFAULT_GOAL := all
+# environment
+APPLICATION_INSIGHTS_NO_STATSBEAT = true
+# default
+MAKE = $(MAKE_COMMAND)
+# environment
+PROGRAMFILES(X86) = C:\Program Files (x86)
+# automatic
+%D = $(patsubst %/,%,$(patsubst %\,%,$(dir $%)))
+# environment
+LOCALAPPDATA = C:\Users\ahmat\AppData\Local
+# environment
+PSMODULEPATH = C:\Program Files\WindowsPowerShell\Modules;C:\Windows\system32\WindowsPowerShell\v1.0\Modules
+# default
+MAKE_COMMAND := make.exe
+# default
+.VARIABLES := 
+# automatic
+*F = $(notdir $*)
+# environment
+PROCESSOR_IDENTIFIER = AMD64 Family 23 Model 113 Stepping 0, AuthenticAMD
+# environment
+OS = Windows_NT
+# environment
+VSCODE_IPC_HOOK = \\.\pipe\842c0eb5-1.102.2-main-sock
+# environment
+RUSTROVER_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\rustrover.vmoptions
+# environment
+HOMEPATH = \Users\ahmat
+# environment
+COMMONPROGRAMFILES(X86) = C:\Program Files (x86)\Common Files
+# environment
+PROMPT = $P$G
+# environment
+MFLAGS = -pqrR
+# automatic
+*D = $(patsubst %/,%,$(patsubst %\,%,$(dir $*)))
+# makefile (from 'Makefile', line 32)
+AVRDUDE_PROGRAMMER = usbasp
+# environment
+SYSTEMROOT = C:\Windows
+# environment
+RUBYMINE_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\rubymine.vmoptions
+# automatic
++D = $(patsubst %/,%,$(patsubst %\,%,$(dir $+)))
+# environment
+DATAGRIP_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\datagrip.vmoptions
+# environment
+VSCODE_L10N_BUNDLE_LOCATION = file:///c%3A/Users/ahmat/.vscode/extensions/ms-ceintl.vscode-language-pack-ru-1.104.2025091009/translations/extensions/vscode.json-language-features.i18n.json
+# automatic
++F = $(notdir $+)
+# environment
+APPDATA = C:\Users\ahmat\AppData\Roaming
+# environment
+TEMP = C:\Users\ahmat\AppData\Local\Temp
+# environment
+AQUA_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\aqua.vmoptions
+# environment
+COMSPEC = C:\Windows\system32\cmd.exe
+# environment
+PYCHARM_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\pycharm.vmoptions
+# default
+MAKEFILES := 
+# automatic
+<F = $(notdir $<)
+# environment
+MKL_SERIAL = YES
+# environment
+LC_ALL = C
+# automatic
+^F = $(notdir $^)
+# makefile (from 'Makefile', line 38)
+OBJCOPY = avr-objcopy
+# default
+SUFFIXES := 
+# environment
+SYSTEMDRIVE = C:
+# environment
+POLYNOM_INSTALL_PATH = C:\Program Files\ASCON\KOMPAS-3D v22\Libs\PolynomLib\
+# environment
+SESSIONNAME = Console
+# environment
+PROCESSOR_REVISION = 7100
+# default
+.INCLUDE_DIRS = .
+# default
+.RECIPEPREFIX := 
+# environment
+CLION_VM_OPTIONS = C:\Users\ahmat\Downloads\PyCharm\jetbra\jetbra\vmoptions\clion.vmoptions
+# environment
+LANG = C
+# environment
+PROCESSOR_LEVEL = 23
+# environment
+VSCODE_PID = 16416
+# environment
+USERDOMAIN_ROAMINGPROFILE = DESKTOP-HRUEK68
+# variable set hash-table stats:
+# Load=138/1024=13%, Rehash=0, Collisions=30/200=15%
+
+# Pattern-specific Variable Values
+
+# No pattern-specific variable values.
+
+# Directories
+
+# . (key c:/temlate_avr, mtime 1758468585): 10 files, no impossibilities.
+
+# 10 files, no impossibilities in 1 directories.
+
+# Implicit Rules
+
+# No implicit rules.
+
+# Files
+
+setup:
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  Implicit/static pattern stem: ''
+#  File does not exist.
+#  File has been updated.
+#  Needs to be updated (-q is set).
+# automatic
+# @ := setup
+# automatic
+# % := 
+# automatic
+# * := 
+# automatic
+# + := 
+# automatic
+# | := 
+# automatic
+# < := 
+# automatic
+# ^ := 
+# automatic
+# ? := 
+# variable set hash-table stats:
+# Load=8/32=25%, Rehash=0, Collisions=1/15=7%
+#  recipe to execute (from 'Makefile', line 48):
+	@echo "[SETUP] Creating directories..."
+	@if not exist "$(OBJ_DIR)" mkdir "$(OBJ_DIR)"
+	@if not exist "$(OBJ_DIR)\HAL_driver_src" mkdir "$(OBJ_DIR)\HAL_driver_src"
+	@echo "[SETUP] Directories ready."
+
+program: flash
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+
+build\TEMPLATE_AVR.elf: build\main.o build\Systick.o build\HAL_driver_src\ADC.o build\HAL_driver_src\GPIO.o build\HAL_driver_src\I2c.o build\HAL_driver_src\MP3_TF16P.o build\HAL_driver_src\UART.o
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 85):
+	@echo "[LD] Linking $@"
+	$(CC) $(LDFLAGS) -o $@ $^
+	@echo "[LD] ELF build complete: $@"
+
+build\main.o: main.c
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 56):
+	@echo "[CC] Compiling $<"
+	$(CC) $(INC_FLAGS) $(CFLAGS) -c $< -o $@
+
+all: setup build\TEMPLATE_AVR.hex
+#  Phony target (prerequisite of .PHONY).
+#  Command line target.
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has been updated.
+#  Needs to be updated (-q is set).
+# variable set hash-table stats:
+# Load=0/32=0%, Rehash=0, Collisions=0/7=0%
+
+.PHONY: all clean flash program size setup
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+build\Systick.o: Systick.c
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 60):
+	@echo "[CC] Compiling $<"
+	$(CC) $(INC_FLAGS) $(CFLAGS) -c $< -o $@
+
+# Not a target:
+main.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+.SUFFIXES:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+Makefile:
+#  Implicit rule search has been done.
+#  Last modified 2025-09-21 18:45:53
+#  File has been updated.
+#  Successfully updated.
+
+size: build\TEMPLATE_AVR.hex
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 107):
+	@echo "[SIZE] Firmware size:"
+	$(SIZE) $(TARGET)
+
+# Not a target:
+Systick.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+.DEFAULT:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+build\HAL_driver_src\GPIO.o: HAL_driver_src\GPIO.c
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 68):
+	@echo "[CC] Compiling $<"
+	$(CC) $(INC_FLAGS) $(CFLAGS) -c $< -o $@
+
+build\HAL_driver_src\UART.o: HAL_driver_src\UART.c
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 80):
+	@echo "[CC] Compiling $<"
+	$(CC) $(INC_FLAGS) $(CFLAGS) -c $< -o $@
+
+clean:
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 112):
+	@echo "[CLEAN] Removing object files and outputs..."
+	@if exist "$(OBJ_DIR)\*.o" del /Q "$(OBJ_DIR)\*.o"
+	@if exist "$(OBJ_DIR)\HAL_driver_src\*.o" del /Q "$(OBJ_DIR)\HAL_driver_src\*.o"
+	@if exist "$(TARGET)" del "$(TARGET)"
+	@if exist "$(ELF_FILE)" del "$(ELF_FILE)"
+	@echo "[CLEAN] Cleanup finished."
+
+# Not a target:
+HAL_driver_src\GPIO.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+HAL_driver_src\UART.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+build\HAL_driver_src\I2c.o: HAL_driver_src\I2c.c
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 72):
+	@echo "[CC] Compiling $<"
+	$(CC) $(INC_FLAGS) $(CFLAGS) -c $< -o $@
+
+build\HAL_driver_src\MP3_TF16P.o: HAL_driver_src\MP3_TF16P.c
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 76):
+	@echo "[CC] Compiling $<"
+	$(CC) $(INC_FLAGS) $(CFLAGS) -c $< -o $@
+
+flash: build\TEMPLATE_AVR.hex
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 99):
+	@echo "[FLASH] Programming MCU via USBasp..."
+	$(AVRDUDE) $(AVRDUDE_FLAGS) -U flash:w:$(TARGET)
+	@echo "[FLASH] Programming complete."
+
+build\HAL_driver_src\ADC.o: HAL_driver_src\ADC.c
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 64):
+	@echo "[CC] Compiling $<"
+	$(CC) $(INC_FLAGS) $(CFLAGS) -c $< -o $@
+
+# Not a target:
+HAL_driver_src\I2c.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+build\TEMPLATE_AVR.hex: build\TEMPLATE_AVR.elf
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 91):
+	@echo "[OBJCOPY] Generating HEX: $@"
+	$(OBJCOPY) -O ihex $< $@
+	@echo "[OBJCOPY] HEX file ready: $@"
+	@echo "[SIZE] Firmware size:"
+	$(SIZE) $@
+
+# Not a target:
+HAL_driver_src\MP3_TF16P.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
+HAL_driver_src\ADC.c:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# files hash-table stats:
+# Load=26/1024=3%, Rehash=0, Collisions=0/70=0%
+# VPATH Search Paths
+
+# No 'vpath' search paths.
+
+# No general ('VPATH' variable) search path.
+
+# strcache buffers: 1 (0) / strings = 33 / storage = 474 B / avg = 14 B
+# current buf: size = 8162 B / used = 474 B / count = 33 / avg = 14 B
+
+# strcache performance: lookups = 76 / hit rate = 56%
+# hash-table stats:
+# Load=33/8192=0%, Rehash=0, Collisions=1/76=1%
+# Finished Make data base on Mon Sep 22 21:26:58 2025
+
+ 
